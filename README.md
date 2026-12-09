@@ -2,6 +2,15 @@
 
 This repository contains a reproducible 2024 cross-country analysis. Run [`analysis.py`](analysis.py) to regenerate the merged data, charts, regressions, robustness checks, and written results from the CSV files in `data/`.
 
+## 考试复习 Test revision
+
+| 资料 | 内容 |
+| --- | --- |
+| [猜题与参考答案 Predicted Exam Questions](revision/predicted-exam-questions.md) | 中英双语预测题目、参考答案与知识点对比表 |
+| [页码索引表 Slide Index](revision/slide-index.md) | 主题与题型对应页码，标注无法搜索的图片页 |
+| [一页速记与答题模板 Cheat Sheet](revision/cheat-sheet.md) | 核心清单、案例表、引用人名与答题模板 |
+| [模拟练习卷与参考答案 Mock Paper](revision/mock-paper-with-answers.md) | 100 分模拟卷，含 11 题中英参考答案与 IRAC 案例分析 |
+
 ## Five-minute presentation
 
 [Download the current English PowerPoint](presentation/fin445_5min_english_revised.pptx). It has six speaking slides plus a final data-source reference slide, with English speaker notes. Slide 3 contains an editable scatter chart, slide 4 embeds the correlation heatmap, and slide 5 contains an editable regression summary table drawn from the output CSV files. The [earlier version](presentation/fin445_5min_english_heatmap.pptx) is still available.
