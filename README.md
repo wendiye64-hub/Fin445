@@ -10,6 +10,8 @@ This repository contains a reproducible 2024 cross-country analysis. Run [`analy
 | [页码索引表 Slide Index](revision/slide-index.md) | 主题与题型对应页码，标注无法搜索的图片页 |
 | [一页速记与答题模板 Cheat Sheet](revision/cheat-sheet.md) | 核心清单、案例表、引用人名与答题模板 |
 | [模拟练习卷与参考答案 Mock Paper](revision/mock-paper-with-answers.md) | 100 分模拟卷，含 11 题中英参考答案与 IRAC 案例分析 |
+| [模拟练习卷二（新闻案例版）附答案 Mock Paper 2](revision/mock-paper-2-with-answers.md) | 新闻情境模拟卷，题目与答案分区，含 11 题及参考答案 |
+| [易得分核心考点 Easy-Marks Core Points](revision/easy-marks-core-points.md) | 24 道核心问答、4 道快速情景题及易错点 |
 
 ## Five-minute presentation
 
