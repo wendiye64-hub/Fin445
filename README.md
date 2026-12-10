@@ -6,6 +6,7 @@ This repository contains a reproducible 2024 cross-country analysis. Run [`analy
 
 | 资料 | 内容 |
 | --- | --- |
+| [PPT 全文中英对照 Bilingual Slide Notes](revision/test-revision-bilingual.md) | 36 页逐段中英对照，含图表、原图与补充解释 |
 | [猜题与参考答案 Predicted Exam Questions](revision/predicted-exam-questions.md) | 中英双语预测题目、参考答案与知识点对比表 |
 | [页码索引表 Slide Index](revision/slide-index.md) | 主题与题型对应页码，标注无法搜索的图片页 |
 | [一页速记与答题模板 Cheat Sheet](revision/cheat-sheet.md) | 核心清单、案例表、引用人名与答题模板 |
